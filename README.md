@@ -56,7 +56,7 @@ Excel (Advanced) | Git/GitHub | Jupyter
 
 ## 🌟 Featured Projects
 
-- **📈 [Sales Dashboard (Power BI)](https://github.com/Tiwari-Praveen-Codes/Tiwari-Praveen.)**  
+- **📈 [Sales Dashboard (Power BI)](https://github.com/Tiwari-Praveen-Codes/Sales-Performance-dashboard-Power-BI)**  
   Analyzed regional sales trends with interactive drill-down reports.
 
 - *🤖 Customer Churn Prediction (ML)*  

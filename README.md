@@ -70,7 +70,7 @@ Excel (Advanced) | Git/GitHub | Jupyter
 ## 📬 Connect With Me
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/praveen-manoj-tiwari-994a9632a)
-- 📧 Email: pt489751@gmail.com
+- 📧 Email: tiwaripraveen571@gmail.com
 
 ---
 
